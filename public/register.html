@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Account — ShopEase</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script src="/js/theme-init.js"></script>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <div class="auth-shell">
+      <div class="panel">
+        <h1 style="font-family:var(--font-display);font-size:1.5rem;margin:0 0 6px;">Create your account</h1>
+        <p style="color:var(--text-muted);margin:0 0 22px;font-size:0.92rem;">Join ShopEase for fast Cash on Delivery checkout and order tracking.</p>
+
+        <div id="auth-feedback"></div>
+
+        <form id="register-form" novalidate>
+          <div class="form-group">
+            <label for="reg-name" class="form-label">Full Name</label>
+            <input type="text" id="reg-name" name="full_name" class="form-control" required placeholder="Letters and spaces only" />
+            <span class="field-error" id="err-full_name"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="reg-email" class="form-label">Email Address</label>
+            <input type="email" id="reg-email" name="email" class="form-control" required placeholder="you@example.com" />
+            <span class="field-error" id="err-email"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="reg-phone" class="form-label">Phone Number</label>
+            <input type="tel" id="reg-phone" name="phone" class="form-control" required placeholder="10-digit mobile number" />
+            <span class="field-error" id="err-phone"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="reg-password" class="form-label">Password</label>
+            <input type="password" id="reg-password" name="password" class="form-control" required placeholder="Min 8 chars, upper, lower &amp; number" />
+            <span class="field-error" id="err-password"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="reg-confirm" class="form-label">Confirm Password</label>
+            <input type="password" id="reg-confirm" name="confirm_password" class="form-control" required placeholder="Re-enter password" />
+            <span class="field-error" id="err-confirm_password"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Create Account</button>
+        </form>
+
+        <div style="border-top:1px solid var(--border-color);margin-top:22px;padding-top:18px;text-align:center;font-size:0.9rem;color:var(--text-muted);">
+          Already have an account? <a href="/login.html" style="color:var(--accent);font-weight:600;">Sign in</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script type="module" src="/js/auth-pages.js"></script>
+</body>
+</html>

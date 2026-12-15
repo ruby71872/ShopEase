@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDF4FF"/>
+      <stop offset="100%" stop-color="#EDE9FE"/>
+    </linearGradient>
+    <radialGradient id="pedestalShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="396" rx="180" ry="24" fill="url(#pedestalShadow)"/>
+  <rect x="170" y="388" width="460" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.75"/>
+  <g transform="translate(260, 110)">
+    
+      <path d="M98,28 L140,68 L182,28 L246,74 L224,132 L196,114 L196,256 L84,256 L84,114 L56,132 L34,74 Z" fill="#DDD6FE" stroke="#5B21B6" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M98,28 L186,160 L84,160" fill="none" stroke="#5B21B6" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M182,28 L138,88" fill="none" stroke="#5B21B6" stroke-width="4" stroke-linecap="round"/>
+      <line x1="84" y1="168" x2="196" y2="168" stroke="#5B21B6" stroke-width="6" stroke-linecap="round"/>
+    
+  </g>
+  <text x="400" y="482" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="600" fill="#1E293B">Silk-Modal Wrap Blouse</text>
+  <text x="400" y="514" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#64748B" letter-spacing="2">MAISON CLARA · WOMENSWEAR</text>
+</svg>
