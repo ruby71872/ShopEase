@@ -1,0 +1,32 @@
+{
+  "name": "shopease",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node scripts/verify-build.js",
+    "preview": "node server.js",
+    "clean": "rm -rf database/shopease.db database/sessions.db",
+    "lint": "node scripts/lint-js.js",
+    "audit:supabase": "node scripts/audit-supabase-migration.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.57.4",
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^13.2.0",
+    "connect-pg-simple": "^10.0.0",
+    "connect-sqlite3": "^0.9.18",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "express-session": "^1.19.0",
+    "express-validator": "^7.3.2",
+    "helmet": "^9.0.0",
+    "multer": "^2.5.0",
+    "pg": "^8.16.3"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
