@@ -63,7 +63,7 @@ router.get('/categories', async (_req, res) => {
       GROUP BY c.id
       ORDER BY c.id ASC
     `);
-  const brands = await rows(
+ const brands = await rows(
     SELECT MIN(TRIM(brand)) AS name, COUNT(*) AS product_count
     FROM products
     WHERE is_active = 1 AND TRIM(brand) != ''
