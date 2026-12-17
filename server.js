@@ -114,8 +114,7 @@ if (usePostgresSessions) {
     idleTimeoutMillis: 30_000,
     connectionTimeoutMillis: 10_000,
   });
-  const PgStore = PgSessionStore(session);
-  sessionStore = new PgStore({ pool: pgPool, tableName: 'session', createTableIfMissing: false });
+  sessionStore = new PgSessionStore({ pool: pgPool, tableName: 'session', createTableIfMissing: false });
 } else {
   sessionStore = new SQLiteStore({ db: path.basename(sessionsDbPath), dir: path.dirname(sessionsDbPath) });
 }
